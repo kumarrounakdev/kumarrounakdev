@@ -1,3 +1,4 @@
+
 <div align="center">
 
   <h1>Rounak Kumar</h1>
@@ -47,7 +48,7 @@
 | :--- | :--- |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,js,html,css" alt="Frontend Tech" /> |
 | **Backend & DB** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend Tech" /> |
-| **Automation** | <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" />  |
+| **Automation** | <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools" /> |
 | **Learning** | <img src="https://skillicons.dev/icons?i=nextjs,ts" alt="Learning: Next.js and TypeScript" /> |
 
@@ -67,8 +68,10 @@
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **Component Vault** | Local-first React app to save, organize, edit, and live-preview reusable UI components with a Monaco editor, tags, collections, and localStorage persistence. | `React` `Vite` `Monaco` `localStorage` | [↗](https://componentvault.netlify.app/) |
-| **Inkheaven** | Booking website, admin dashboard and n8n backend for a tattoo studio. No database. | `React` `n8n` `Webhook` `GSAP` | [↗](https://github.com/kumarrounakdev/inkheaven/) |
+| **BlogSphere** | MERN blogging platform with JWT auth, RBAC, blog CRUD, likes/comments/bookmarks, and an admin dashboard. | `MongoDB` `Express` `React` `Node.js` `JWT` | [Live Demo](https://blog-sphere-lv7k.vercel.app/) · [GitHub](https://github.com/kumarrounakdev/blog-sphere) |
+| **Devfolio v2** | A macOS-inspired interactive developer portfolio featuring draggable app windows, a dock, menu bar, keyboard navigation, responsive mobile experience, theme switching, and reduced-motion support. | `React 19` `Vite` `GSAP` `Lucide React` `CSS` | [Live Demo](https://kumarrounak.is-a.dev/) · [GitHub](https://github.com/kumarrounakdev/devfolio-v2) |
+| **Inkheaven** | Booking website, admin dashboard and n8n backend for a tattoo studio. No database. | `React` `n8n` `Webhook` `GSAP` | [Live Website](https://inkheaven-mu.vercel.app/) · [Admin Dashboard](https://inkdesk-xi.vercel.app/) · [GitHub](https://github.com/kumarrounakdev/inkheaven/) |
+| **Component Vault** | Local-first React app to save, organize, edit, and live-preview reusable UI components with a Monaco editor, tags, collections, and localStorage persistence. | `React` `Vite` `Monaco` `localStorage` | [Live Demo](https://componentvault.netlify.app/) · [GitHub](https://github.com/kumarrounakdev/component-vault) |
 
 ---
 
@@ -105,11 +108,11 @@
     </a>
   </p>
 
-| Channel | Contact Detail | Direct Link |
-| :--- | :--- | :---: |
-| **LinkedIn** | `kumar-rounak-dev` | [Visit Profile](https://www.linkedin.com/in/kumar-rounak-dev/) |
-| **Email** | `kumarrounak.dev@gmail.com` | [Send Mail](mailto:kumarrounak.dev@gmail.com) |
-| **WhatsApp / Phone** | `+91 81787 82184` | [Chat on WhatsApp](https://wa.me/918178782184) |
+  | Channel | Contact Detail | Direct Link |
+  | :--- | :--- | :---: |
+  | **LinkedIn** | `kumar-rounak-dev` | [Visit Profile](https://www.linkedin.com/in/kumar-rounak-dev/) |
+  | **Email** | `kumarrounak.dev@gmail.com` | [Send Mail](mailto:kumarrounak.dev@gmail.com) |
+  | **WhatsApp / Phone** | `+91 81787 82184` | [Chat on WhatsApp](https://wa.me/918178782184) |
 
 </div>
 
