@@ -64,16 +64,55 @@
 
 ---
 
+
 ### 🚀 Featured Projects
 
-| Project | Description | Tech Stack | Link |
-| :--- | :--- | :--- | :---: |
-| **BlogSphere** | MERN blogging platform with JWT auth, RBAC, blog CRUD, likes/comments/bookmarks, and an admin dashboard. | `MongoDB` `Express` `React` `Node.js` `JWT` | [Live Demo](https://blog-sphere-lv7k.vercel.app/) · [GitHub](https://github.com/kumarrounakdev/blog-sphere) |
-| **Devfolio v2** | A macOS-inspired interactive developer portfolio featuring draggable app windows, a dock, menu bar, keyboard navigation, responsive mobile experience, theme switching, and reduced-motion support. | `React 19` `Vite` `GSAP` `Lucide React` `CSS` | [Live Demo](https://kumarrounak.is-a.dev/) · [GitHub](https://github.com/kumarrounakdev/devfolio-v2) |
-| **Inkheaven** | Booking website, admin dashboard and n8n backend for a tattoo studio. No database. | `React` `n8n` `Webhook` `GSAP` | [Live Website](https://inkheaven-mu.vercel.app/) · [Admin Dashboard](https://inkdesk-xi.vercel.app/) · [GitHub](https://github.com/kumarrounakdev/inkheaven/) |
-| **Component Vault** | Local-first React app to save, organize, edit, and live-preview reusable UI components with a Monaco editor, tags, collections, and localStorage persistence. | `React` `Vite` `Monaco` `localStorage` | [Live Demo](https://componentvault.netlify.app/) · [GitHub](https://github.com/kumarrounakdev/component-vault) |
+<table width="100%">
+  <tr>
+    <td colspan="2" width="100%">
+      <sub>01 / FULL STACK</sub>
+      <h3>BlogSphere</h3>
+      <p>MERN blogging platform with JWT authentication, RBAC, blog CRUD, likes, comments, bookmarks, and an admin dashboard.</p>
+      <sub><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>JWT</code></sub>
+      <br/><br/>
+      <a href="https://blog-sphere-lv7k.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo_↗-059669?style=flat-square" /></a>
+      <a href="https://github.com/kumarrounakdev/blog-sphere"><img src="https://img.shields.io/badge/GitHub_↗-24292e?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <sub>02 / PORTFOLIO</sub>
+      <h3>Devfolio v2</h3>
+      <p>macOS-inspired interactive developer portfolio featuring desktop windows, dock, menu bar, keyboard navigation, and a responsive mobile experience.</p>
+      <sub><code>React 19</code> <code>Vite</code> <code>GSAP</code> <code>CSS</code></sub>
+      <br/><br/>
+      <a href="https://kumarrounak.is-a.dev/"><img src="https://img.shields.io/badge/Live_Demo_↗-059669?style=flat-square" /></a>
+      <a href="https://github.com/kumarrounakdev/devfolio-v2"><img src="https://img.shields.io/badge/GitHub_↗-24292e?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+    <td width="50%">
+      <sub>03 / AUTOMATION</sub>
+      <h3>Inkheaven</h3>
+      <p>Tattoo studio booking website with an admin dashboard and n8n-powered backend automation.</p>
+      <sub><code>React</code> <code>n8n</code> <code>Webhooks</code> <code>GSAP</code></sub>
+      <br/><br/>
+      <a href="https://inkheaven-mu.vercel.app/"><img src="https://img.shields.io/badge/Website_↗-059669?style=flat-square" /></a>
+      <a href="https://inkdesk-xi.vercel.app/"><img src="https://img.shields.io/badge/Admin_Dashboard_↗-0D9488?style=flat-square" /></a>
+      <a href="https://github.com/kumarrounakdev/inkheaven/"><img src="https://img.shields.io/badge/GitHub_↗-24292e?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <sub>04 / DEVELOPER TOOL</sub>
+      <h3>Component Vault</h3>
+      <p>Local-first React workspace to save, organize, edit, and live-preview reusable UI components with Monaco Editor, tags, collections, and localStorage persistence.</p>
+      <sub><code>React</code> <code>Vite</code> <code>Monaco Editor</code> <code>localStorage</code></sub>
+      <br/><br/>
+      <a href="https://componentvault.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo_↗-059669?style=flat-square" /></a>
+      <a href="https://github.com/kumarrounakdev/component-vault"><img src="https://img.shields.io/badge/GitHub_↗-24292e?style=flat-square&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
 
----
 
 ### 🎓 Education & Training
 
